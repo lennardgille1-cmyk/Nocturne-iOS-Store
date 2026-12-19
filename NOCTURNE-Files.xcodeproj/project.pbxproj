@@ -18,7 +18,7 @@
   A1000000000000000000000C = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000009,A1000000000000000000000A,A1000000000000000000000B,A10000000000000000000021,); runOnlyForDeploymentPostprocessing = 0;};
   A1000000000000000000000D = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000022,); runOnlyForDeploymentPostprocessing = 0;};
   A1000000000000000000000E = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
-  A1000000000000000000000F = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000012; buildPhases = (A1000000000000000000000C,A1000000000000000000000D,A1000000000000000000000E,); buildRules = (); dependencies = (); name = "NOCTURNE Files"; productName = "NOCTURNE Files"; productReference = A10000000000000000000005; productType = "com.apple.product-type.application";};
+  A1000000000000000000000F = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000012; buildPhases = (A1000000000000000000000C,A1000000000000000000000D,A1000000000000000000000E,); buildRules = (); dependencies = (); name = "NOCTURNE Files"; productName = "NOCTURNE Files"; productReference = A10000000000000000000005; productType = "com.apple.product-type.application"; packageProductDependencies = (A10000000000000000000024,);};
   A10000000000000000000010 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600;}; buildConfigurationList = A10000000000000000000013; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en,Base,); mainGroup = A10000000000000000000007; productRefGroup = A10000000000000000000008; projectDirPath = ""; projectRoot = ""; targets = (A1000000000000000000000F,); packageReferences = (A10000000000000000000023,);};
   A10000000000000000000011 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000014,A10000000000000000000015,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
   A10000000000000000000012 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000016,A10000000000000000000017,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
@@ -30,5 +30,10 @@
   A10000000000000000000018 = {isa = XCBuildConfiguration; buildSettings = {}; name = Debug;};
   A10000000000000000000019 = {isa = XCBuildConfiguration; buildSettings = {}; name = Release;};
  };
- A10000000000000000000020 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPAWorkspace.swift; sourceTree = "<group>";};\n  A10000000000000000000021 = {isa = PBXBuildFile; fileRef = A10000000000000000000020;};\n  A10000000000000000000022 = {isa = PBXBuildFile; productRef = A10000000000000000000024;};\n  A10000000000000000000023 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/weichsel/ZIPFoundation"; requirement = {kind = upToNextMajorVersion; minimumVersion = 0.9.19;};};\n  A10000000000000000000024 = {isa = XCSwiftPackageProductDependency; package = A10000000000000000000023; productName = ZIPFoundation;};\n  rootObject = A10000000000000000000010;
+ A10000000000000000000020 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPAWorkspace.swift; sourceTree = "<group>";};
+  A10000000000000000000021 = {isa = PBXBuildFile; fileRef = A10000000000000000000020;};
+  A10000000000000000000022 = {isa = PBXBuildFile; productRef = A10000000000000000000024;};
+  A10000000000000000000023 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/weichsel/ZIPFoundation"; requirement = {kind = upToNextMajorVersion; minimumVersion = 0.9.19;};};
+  A10000000000000000000024 = {isa = XCSwiftPackageProductDependency; package = A10000000000000000000023; productName = ZIPFoundation;};
+  rootObject = A10000000000000000000010;
 }
