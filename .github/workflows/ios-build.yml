@@ -20,6 +20,9 @@ jobs:
           sudo xcode-select -s /Applications/Xcode_16.4.app/Contents/Developer
           xcodebuild -version
 
+      - name: Resolve Swift packages
+        run: xcodebuild -resolvePackageDependencies -project NOCTURNE-Files.xcodeproj -scheme "NOCTURNE Files"
+
       - name: Build for iOS Simulator
         run: |
           xcodebuild \
