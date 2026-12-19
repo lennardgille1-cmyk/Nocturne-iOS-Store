@@ -1,16 +1,23 @@
-# NOCTURNE iOS Store
+# NOCTURNE — iOS Store
 
-A mobile-first progressive web app (PWA) for discovering iOS apps and reading installation-method guidance.
+A mobile-first progressive web app for discovering iOS apps, signing tools and developer projects.
 
 ## Features
-- Responsive dark interface with orange accents
-- Search and category filters
-- App detail dialogs and external project links
-- Installable PWA manifest and service-worker cache
-- Static app catalog in `app.js`
+- Responsive dark-first interface and optional light theme
+- Search, category filters, sorting and saved favorites
+- App profiles with platform, installation notes and official links
+- Download actions open developer-controlled pages or official App Store listings
+- PWA manifest and offline shell caching
+- No external JavaScript dependencies
+
+## Downloads and installation
+NOCTURNE does not mirror IPA files or re-sign apps. A static GitHub Pages site cannot securely sign iOS apps or install them onto a device. Download links point to project-controlled websites or official App Store listings. Signing and installation happen using the developer's documented workflow and Apple's supported mechanisms.
 
 ## Deploy
-Enable GitHub Pages for the `main` branch and repository root. Open the published HTTPS URL on iPhone Safari, then use Share → Add to Home Screen.
+Enable GitHub Pages for the main branch and repository root. Open the published HTTPS site in Safari and use Share → Add to Home Screen.
 
-## Safety and scope
-This is an app directory and guide, not an IPA signer or installer. iOS installation still happens through the selected official tool and Apple's supported signing mechanisms. Verify app provenance and never trust unknown certificates or profiles.
+## Add an app
+Edit the APPS array in app.js. Add only download destinations checked and controlled by the developer or an official app store.
+
+## Security
+NOCTURNE is independent and not affiliated with Apple. It does not bypass Apple security, host third-party IPA files, validate certificates, or guarantee external downloads. Never install unknown profiles or certificates.
