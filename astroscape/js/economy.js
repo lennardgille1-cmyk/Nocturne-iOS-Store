@@ -1,0 +1,1 @@
+export function buy(state,cost){if(state.credits<cost)return false;state.credits-=cost;return true}
